@@ -26,9 +26,9 @@ For example, if I suspect that the process `svchost.exe` is infected, and I want
 If the process was indeed infected, malware has injected its implants inside. PE-sieve will detect them and dump into a dedicated folder, along with a JSON report describing details of the detected material. 
 The implanted PE files will be automatically unmapped, reconstructed, and ready to be analyzed by other tools.
 
-If, in case of scanning a particular process, you want to <b>scan your full system with PE-sieve</b>, you can use [HollowsHunter](https://github.com/hasherezade/hollows_hunter) - a PE-sieve wrapper with some extended features.
+If, in case of scanning a particular process, you want to <b>scan your full system with PE-sieve</b>, you can use [HollowsHunter](https://github.com/hasherezade/hollows_hunter) - a wrapper with some extended features.
 
-PE-sieve comes with a simple command-line interface. The parameters allows to extend the functionality beyond the default scan. To see the full list of commands, you can deploy PE-sieve without any parameters.
+PE-sieve comes with a simple command-line interface. The parameters allows to extend the functionality beyond the default scan. To see the full list of commands, you can deploy it without any parameters.
 
 ![PE-sieve commands](https://user-images.githubusercontent.com/3115348/47978022-9cdc7580-e0bb-11e8-8657-6c7bd6e52ec9.png)
 
