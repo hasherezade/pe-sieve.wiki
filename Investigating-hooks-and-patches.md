@@ -3,13 +3,13 @@ TAG format is a very simple, custom format dedicated to annotate offsets in exec
 ```
 <RVA>;<comment>
 ```
-PE-sieve uses this format to annotate offsets in the PE file, where the hooks (or other type of patches) have been detected.
+PE-sieve uses this format to annotate offsets in the PE file, where the hooks (or other type of patches) have been discovered.
 
-If the PE-sieve discovered any patches, the modified PE file will be dumped, but also a TAG file will be generated in addition to the main JSON report:
+If the PE-sieve detected any patches, the modified PE file will be dumped along with the accompanying TAG file:
 
 ![Dumped TAG file](https://hshrzd.files.wordpress.com/2018/09/tag_file.png)
 
-Example of a report, along with a TAG file describing the detected hooks:
+Example of a main JSON report - noting about the number of patches, and a TAG file - describing more details:
 
 ![Report with patches](https://hshrzd.files.wordpress.com/2018/09/report_with_patches.png)
 
