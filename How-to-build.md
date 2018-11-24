@@ -1,4 +1,4 @@
-PE-sieve is dedicated to work on Windows. It was tested with multiple versions of Visual Studio. <br/>
+PE-sieve is dedicated to work on Windows (>= XP). It was tested with multiple versions of Visual Studio. <br/>
 You need to have [git](https://git-scm.com/downloads) and [CMake](https://cmake.org/) installed on your system.
 
 ### Clone the repository
