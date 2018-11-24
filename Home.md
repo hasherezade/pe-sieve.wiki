@@ -1,3 +1,5 @@
+# FAQ
+
 ### What is PE-sieve?
 <b>PE-sieve</b> is a light-weight tool that helps to detect malware running on the system, as well as to collect the potentially malicious material for further analysis.<br/>
 Recognizes and dumps variety of implants within the scanned process, such as:
