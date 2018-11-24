@@ -5,6 +5,10 @@ In order to use it in your projects you need to include the following headers:
 <hr/>
 
 Currently, 3 functions are exported:
+
+![PE-sieve DLL exports](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/dll_exports.png)
+
+Their definitions are in the header [`pe-sieve/include/pe_sieve_api.h`](https://github.com/hasherezade/pe-sieve/blob/master/include/pe_sieve_api.h):
 ```
 void PESIEVE_API __stdcall PESieve_help(void);
 DWORD PESIEVE_API __stdcall PESieve_version(void);
