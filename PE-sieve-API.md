@@ -23,19 +23,19 @@ role: information
 <hr/>
 
 ### `PESieve_version`
-role : information
 header:
 ```
 DWORD PESIEVE_API __stdcall PESieve_version(void);
 ```
+role : information
   + Returns a version number [in a `DWORD` form](https://github.com/hasherezade/pe-sieve/blob/master/pe_sieve.h#L11).
 <hr/>
 
 ### `PESieve_scan`
-role : scan
 header:
 ```
 t_report PESIEVE_API __stdcall PESieve_scan(t_params args);
 ```
+role : scan
   + Performs a PE-sieve scan with a supplied set of parameters (defined as a structure [`t_params`](https://github.com/hasherezade/pe-sieve/blob/master/include/pe_sieve_types.h)). Returns a summary of the scan in a variable of type [`t_report`](https://github.com/hasherezade/pe-sieve/blob/master/include/pe_sieve_types.h).
 <hr/>
