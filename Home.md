@@ -5,6 +5,8 @@ Recognizes and dumps variety of implants within the scanned process, such as:
 + shellcodes
 + hooks, and other in-memory patches.
 Detects inline hooks, Process Hollowing, Process Doppelgänging, Reflective DLL Injection, etc.
+
+It can be used for dynamic malware unpacking.
 <hr/>
 
 ### How to get it?
