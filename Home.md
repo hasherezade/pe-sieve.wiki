@@ -37,7 +37,7 @@ For example, if I suspect that the process `svchost.exe` is infected, and I want
 ![Scanning a process](https://hshrzd.files.wordpress.com/2018/09/detected1.png)
 
 If the process was indeed infected, malware has injected its implants inside. PE-sieve will detect them and dump into a dedicated folder, along with a JSON report describing details of the detected material. 
-The implanted PE files will be automatically unmapped, reconstructed, and ready to be analyzed by other tools.
+The implanted PE files will be automatically unmapped, reconstructed, and ready to be analyzed by other tools. If any of the modules within the process was hooked or patched, PE-sieve will generate [a TAG file, helpful in investigating the changes](https://github.com/hasherezade/pe-sieve/wiki/Investigating-hooks-and-patches).
 
 PE-sieve comes with a simple command-line interface. The parameters allows to extend the functionality beyond the default scan. To see the full list of commands, you can deploy it without any parameters.
 
