@@ -50,7 +50,9 @@ If, in case of scanning a particular process, you want to <b>scan your full syst
 Hollows Hunter is a command-line application with an interface similar to PE-sieve:
 
 ![HollowsHunter interface](https://user-images.githubusercontent.com/3115348/47977923-3c4d3880-e0bb-11e8-85a4-5af5756959e1.png)
+<hr/>
 
 ### Other projects using PE-sieve/HollowsHunter
 + [LOKI](https://github.com/Neo23x0/Loki) - using PE-sieve
 + [tknk_scanner](https://github.com/pinksawtooth/tknk_scanner) - using HollowsHunter
+<hr/>
