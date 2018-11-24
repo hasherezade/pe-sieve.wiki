@@ -7,6 +7,17 @@ Recognizes and dumps variety of implants within the scanned process, such as:
 Detects inline hooks, Process Hollowing, Process Doppelgänging, Reflective DLL Injection, etc.
 <hr/>
 
+### How to get it?
+
+You can download the latest stable release from [releases](https://github.com/hasherezade/pe-sieve/releases).<br/>
+Fresh test builds (ahead of the official release) can be found here:
++ [32-bit](https://goo.gl/PnM3U2)
++ [64-bit](https://goo.gl/scP1Hi)
+
+If you want to build it by yourself from the sources, follow this [small guide](https://github.com/hasherezade/pe-sieve/wiki/How-to-build).
+
+<hr/>
+
 ### How it works?
 
 [See the following slides for the detailed explanation](https://speakerdeck.com/hshrzd/pe-sieve-detecting-hooking-and-code-implants)
