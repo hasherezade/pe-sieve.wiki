@@ -22,7 +22,7 @@ Format:
 ```
 <RVA>;<hooked_function>-><VA where the hook leads to>;<size of the patch>
 ```
-From the above report we can read, that 2 functions in the User32.dll have been hooked: `CreateWindowExW` and `CharUpperW`.
+For example – in the application presented above, two functions within User32.dll have been hooked: `CreateWindowExW` and `CharUpperW`. Their execution was redirected appropriately to offsets `0x402551` and `0x4017be`. We can find that those offsets are located in the main module, that was loaded at base `0x400000`.
 
 Since the file that was patched is also dumped on the disk, we can load it into a disassembler and visit the annotated offsets, to see the hooks/patches in their original context. 
 
@@ -33,8 +33,6 @@ The TAG file can be loaded i.e. into [PE-bear](https://github.com/hasherezade/pe
 TAG format is natively supported by PE-bear. Once you load the dumped executable into PE-bear, appropriate tag file will be automatically loaded (the only condition is, the TAG file must be located in the same directory as the PE).
 
 ![Hooks in PE-bear](https://hshrzd.files.wordpress.com/2018/09/pe_bear_loaded.png)
-
-For example – in the application presented above, two functions within User32.dll have been hooked and their execution was redirected to the main module, loaded at 0x400000.
 
 ### Loading TAGs into IDA
 
