@@ -13,9 +13,29 @@ t_report PESIEVE_API __stdcall PESieve_scan(t_params args);
 
 <hr/>
 
-+ `PESieve_help` : information
+### `PESieve_help` 
+header:
+```
+void PESIEVE_API __stdcall PESieve_help(void);
+```
+role: information
   + Shows a MessageBox with the informations about PE-sieve.
-+ `PESieve_version` : information
+<hr/>
+
+### `PESieve_version`
+role : information
+header:
+```
+DWORD PESIEVE_API __stdcall PESieve_version(void);
+```
   + Returns a version number [in a `DWORD` form](https://github.com/hasherezade/pe-sieve/blob/master/pe_sieve.h#L11).
-+ `PESieve_scan` : scan
+<hr/>
+
+### `PESieve_scan`
+role : scan
+header:
+```
+t_report PESIEVE_API __stdcall PESieve_scan(t_params args);
+```
   + Performs a PE-sieve scan with a supplied set of parameters (defined as a structure [`t_params`](https://github.com/hasherezade/pe-sieve/blob/master/include/pe_sieve_types.h)). Returns a summary of the scan in a variable of type [`t_report`](https://github.com/hasherezade/pe-sieve/blob/master/include/pe_sieve_types.h).
+<hr/>
