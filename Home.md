@@ -10,7 +10,7 @@ Detects inline hooks, Process Hollowing, Process Doppelgänging, Reflective DLL 
 
 It can be used for dynamic malware unpacking (see examples [here](https://www.youtube.com/watch?v=rH4XzNwgVoo&list=PL3CZ2aaB7m81RkmXVIMakHGh6-MEwhe4i)).
 
-PE-sieve is dedicated to Windows, the lowest supported version is XP.
+PE-sieve works on Windows, the lowest supported version is XP.
 <hr/>
 
 ### How to get it?
