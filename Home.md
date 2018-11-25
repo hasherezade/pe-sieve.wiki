@@ -14,7 +14,7 @@ It can be used for dynamic malware unpacking (see examples [here](https://www.yo
 PE-sieve works on Windows, the lowest supported version is XP.
 <hr/>
 
-### For whom this tool is dedicated?
+### For whom is this tool dedicated?
 
 This tool is intended to help malware analysts, malware hunters, and incident responders in their daily work.
 
