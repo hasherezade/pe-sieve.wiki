@@ -27,7 +27,7 @@ It can also help in cases when the infected client don't know what is the sample
 
 ### Is PE-sieve an anti-malware solution?
 
-Not really. PE-sieve hints about suspicious indicators, however it does not give a final judgment if the process was in fact malicious. For example, it detects hooks - but it cannot judge if the hook was done for malicious or for legitimate purpose. So, it's role is rather to supply a raw material for further processing/analysis, and for hinting what are the processes you should examine closer.
+Not really. PE-sieve hints about suspicious indicators, however it does not give a final judgment if the process was in fact malicious. For example, it detects hooks - but it cannot judge if the hook was done for malicious or for legitimate purpose. So, it's role is rather to supply a raw material for further processing/analysis, and to hint what are the processes you should examine closer.
 
 <hr/>
 
