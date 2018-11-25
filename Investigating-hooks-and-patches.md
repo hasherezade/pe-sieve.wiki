@@ -7,11 +7,11 @@ PE-sieve uses this format to annotate offsets in the PE file, where the hooks (o
 
 If the PE-sieve detected any patches, the modified PE file will be dumped along with the accompanying TAG file:
 
-![Dumped TAG file](https://hshrzd.files.wordpress.com/2018/09/tag_file.png)
+![Dumped TAG file](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/dump_with_tag.png)
 
 Example of a main JSON report - noting about the number of patches, and a TAG file - describing more details:
 
-![Report with patches](https://hshrzd.files.wordpress.com/2018/09/report_with_patches.png)
+![Report with patches](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/json_and_tags.png)
 
 Content of the TAG file:
 ```
@@ -32,7 +32,7 @@ The TAG file can be loaded i.e. into [PE-bear](https://github.com/hasherezade/pe
 
 TAG format is natively supported by PE-bear. Once you load the dumped executable into PE-bear, appropriate tag file will be automatically loaded (the only condition is, the TAG file must be located in the same directory as the PE).
 
-![Hooks in PE-bear](https://hshrzd.files.wordpress.com/2018/09/pe_bear_loaded.png)
+![Hooks in PE-bear](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/tags_in_pe-bear.png)
 
 ### Loading TAGs into IDA
 
@@ -40,10 +40,10 @@ The same TAG file can be also loaded into IDA, with the help of the [IFL plugin]
 
 First load the dumped executable, where the hooks/patches have been detected. Open IFL, then click "Load names" that is located at the bottom of the panel:
 
-![Load Tags](https://hshrzd.files.wordpress.com/2018/07/load_names.png)
+![IFL -> Load names](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida1.png)
 
 Then, choose the TAG format from the menu:
 
-![Choose TAG format](https://hshrzd.files.wordpress.com/2018/07/tag.png)
+![Choose TAG format](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida2.png)
 
 And supply the appropriate TAG file. The comments describing patched places will be added into IDA database.
