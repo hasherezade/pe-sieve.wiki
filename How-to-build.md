@@ -16,7 +16,7 @@ You can configure the PE-sieve to be built in one of the 2 flavors:
 + as an EXE (default) 
 + as a DLL (enabled by the option: `PESIEVE_AS_DLL`):
 
-![Build as a DLL](https://hshrzd.files.wordpress.com/2018/01/build_as_dll.png)
+![Build as a DLL](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/cmake_build.png)
 
 4. After configuring the project, press `Generate`
 5. Open the created project in Visual Studio and build it.
