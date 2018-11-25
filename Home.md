@@ -33,7 +33,7 @@ Not really. PE-sieve hints about suspicious indicators, however it does not give
 
 ### How to get it?
 
-You can download the latest stable release from [releases](https://github.com/hasherezade/pe-sieve/releases).<br/>
+You can download <b>the latest stable version</b> from [releases](https://github.com/hasherezade/pe-sieve/releases).<br/>
 Fresh test builds (ahead of the official release) can be found here:
 + [32-bit](https://goo.gl/PnM3U2)
 + [64-bit](https://goo.gl/scP1Hi)
