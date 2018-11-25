@@ -6,11 +6,29 @@ Recognizes and dumps variety of implants within the scanned process, such as:
 + replaced/injected PEs
 + shellcodes
 + hooks, and other in-memory patches.
+
 Detects inline hooks, Process Hollowing, Process Doppelgänging, Reflective DLL Injection, etc.
 
 It can be used for dynamic malware unpacking (see examples [here](https://www.youtube.com/watch?v=rH4XzNwgVoo&list=PL3CZ2aaB7m81RkmXVIMakHGh6-MEwhe4i)).
 
 PE-sieve works on Windows, the lowest supported version is XP.
+<hr/>
+
+### For whom this tool is dedicated?
+
+This tool is intended to help malware analysts, malware hunters, and incident responders in their daily work.
+
+Having a new sample to be analyzed, we can unpack it with PE-sieve very fast, extracting the payload that can be then easily identified and used for further analysis.
+
+When we want to collect material from an infected system of a client. HollowsHunter (an extended PE-sieve based scanner) can scan full system, dumping the injected code from each and every accessible process.
+
+It can also help in cases when the infected client don't know what is the sample that started the infection. PE-sieve/Hollows hunter will search injected material in running processes, and then dump the malicious PE.
+<hr/>
+
+### Is PE-sieve an anti-malware solution?
+
+Not really. PE-sieve hints about suspicious indicators, however it does not give a final judgment if the process was in fact malicious. For example, it detects hooks - but it cannot judge if the hook was done for malicious or for legitimate purpose. So, it's role is rather to supply a raw material for further processing/analysis, and for hinting what are the processes you should examine closer.
+
 <hr/>
 
 ### How to get it?
