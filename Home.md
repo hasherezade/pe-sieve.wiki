@@ -20,14 +20,14 @@ This tool is intended to help malware analysts, malware hunters, and incident re
 
 Having a new sample to be analyzed, we can unpack it with PE-sieve very fast, extracting the payload that can be then easily identified and used for further analysis.
 
-When we want to collect material from an infected system of a client. HollowsHunter (an extended PE-sieve based scanner) can scan full system, dumping the injected code from each and every accessible process.
+When we want to collect material from an infected system of a client, [HollowsHunter](https://github.com/hasherezade/hollows_hunter) (an extended PE-sieve based scanner) can scan the full system, dumping the injected code from each and every accessible process.
 
-It can also help in cases when the infected client don't know what is the sample that started the infection. PE-sieve/Hollows hunter will search injected material in running processes, and then dump the malicious PE.
+It can also help in cases when the infected client doesn't know what is the sample that started the infection. PE-sieve/Hollows hunter will search injected material in running processes, and then dump the malicious PE.
 <hr/>
 
 ### Is PE-sieve an anti-malware solution?
 
-Not really. PE-sieve hints about suspicious indicators, however it does not give a final judgment if the process was in fact malicious. For example, it detects hooks - but it cannot judge if the hook was done for malicious or for legitimate purpose. So, it's role is rather to supply a raw material for further processing/analysis, and to hint what are the processes you should examine closer.
+Not really. PE-sieve hints about suspicious indicators, however it does not give a final judgment if the process was in fact malicious. For example, it detects hooks - but it cannot judge if the hook was done for malicious or for legitimate purpose. So, its role is rather to supply a raw material for further processing/analysis, and to hint what are the processes you should examine closer.
 
 <hr/>
 
