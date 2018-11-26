@@ -32,6 +32,12 @@ The TAG file can be loaded i.e. into [PE-bear](https://github.com/hasherezade/pe
 
 TAG format is natively supported by PE-bear. Once you load the dumped executable into PE-bear, appropriate tag file will be automatically loaded (the only condition is, the TAG file must be located in the same directory as the PE).
 
+You can see the list of all the tags by opening the dedicated panel:
+
+![Tags panel in PE-bear](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/tags_panel.png)
+
+The tagged offsets will be marked with a "star" in the disassembler view:
+
 ![Hooks in PE-bear](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/tags_in_pe-bear.png)
 
 ### Loading TAGs into IDA
