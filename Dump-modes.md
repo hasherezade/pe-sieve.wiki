@@ -1,3 +1,14 @@
+##### Option: `/dmode`
+```
+/dmode <*dump_mode>
+	: Set in which mode the detected PE files should be dumped.
+*dump_mode:
+	0 - autodetect (default)
+	1 - virtual (as it is in the memory, no unmapping)
+	2 - unmapped (converted to raw using sections' raw headers)
+	3 - realigned raw (converted raw format to be the same as virtual)
+```
+
 PE-sieve detects and dumps variety of implants installed in the process' memory.
 Before dumping, it tries to reconstruct the payload in the best possible way, so that it will be ready for further analysis.
 
