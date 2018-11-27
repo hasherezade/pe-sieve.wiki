@@ -14,6 +14,6 @@ Before dumping, it tries to reconstruct the payload in the best possible way, so
 
 Due to the fact that there are variety of packers/crypters, dumping different payloads requires different approaches.
 
-PE-sieve offers 3 different dump modes, and autodetection of the mode that is the best fit to unpack a particular sample. In most of the cases the automatic mode will work, offering the best solution. However, if the user wants to manually switch the mode, it can be achieved using an option `/dmode`.
+PE-sieve offers 3 different dump modes, and autodetection of the mode that is the best fit to unpack a particular sample. In most of the cases the automatic mode will work, offering the best solution. However, if the user wants to manually switch the mode, it can be achieved using the option `/dmode`.
 
 More information about the dump modes you can find in [the video](https://www.youtube.com/watch?v=pQY-Fq9I4fs).
