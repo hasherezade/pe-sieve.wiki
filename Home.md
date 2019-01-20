@@ -31,6 +31,12 @@ Not really. PE-sieve hints about suspicious indicators, however it does not give
 
 <hr/>
 
+### PE-sieve gives me a lot of false positives! Why?
+
+I need to emphasize it again: PE-sieve is a tool to detect code implants, not to make a judgment about them. It will detect all sort of hooks, hot-patching, and modifications in a process. There are multiple reasons why such modifications can be installed, and they may not necessarily be malicious. PE-sieve may be especially noisy in presence of some antivirus software - just because they do monitor applications by hooking them. I am planning to implement whitelists in the future, that would help to reduce the noise. 
+
+<hr/>
+
 ### How to get it?
 
 You can download <b>the latest stable version</b> from [releases](https://github.com/hasherezade/pe-sieve/releases).<br/>
