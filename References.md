@@ -1,7 +1,9 @@
 ### Other projects using PE-sieve / HollowsHunter
-+ [Loki - Simple IOC Scanner](https://github.com/Neo23x0/Loki) - using PE-sieve
-+ [tknk_scanner - a community-based integrated malware identification system](https://github.com/nao-sec/tknk_scanner) - using HollowsHunter
-+ [whack-a-proc: catch hidden executables as they are injected](https://mauronz.github.io/whack-a-proc/) - using PE-sieve
++ [Loki](https://github.com/Neo23x0/Loki) - Simple IOC Scanner - _using PE-sieve_
++ [tknk_scanner](https://github.com/nao-sec/tknk_scanner): a community-based integrated malware identification system - _using HollowsHunter_
++ [whack-a-proc](https://mauronz.github.io/whack-a-proc/): catch hidden executables as they are injected - _using PE-sieve_
++ [posq-ext-bin](https://github.com/polylogyx/osq-ext-bin) : extension to osquery windows that enhances it with real-time telemetry, log monitoring and other endpoint data collection - _using PE-sieve_
+
 ### Mirrors
 
 + [PE-sieve at Softpedia](https://www.softpedia.com/get/Security/Security-Related/PE-sieve.shtml)
