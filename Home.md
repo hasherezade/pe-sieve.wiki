@@ -4,3 +4,17 @@ Welcome to the PE-sieve wiki!
 
 Start by reading the [FAQ - Frequently Asked Questions](https://github.com/hasherezade/pe-sieve/wiki/1.-FAQ)
 
+Table of Contents
+--
+1. [FAQ](https://github.com/hasherezade/pe-sieve/wiki/1.-FAQ)
+2. [How to build](https://github.com/hasherezade/pe-sieve/wiki/2.-How-to-build)
+3. [Default features](https://github.com/hasherezade/pe-sieve/wiki/3.-Default-features)
+   *  [Investigating hooks and patches](https://github.com/hasherezade/pe-sieve/wiki/3.1.-Investigating-hooks-and-patches)
+   *  [Payload reconstruction: PE header](https://github.com/hasherezade/pe-sieve/wiki/3.2.-Payload-reconstruction:-PE-header)
+4. [Additional features](https://github.com/hasherezade/pe-sieve/wiki/4.-Additional-features-(options))
+   *  [Detect shellcodes (shellc)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
+   *  [Change dump mode (dmode)](https://github.com/hasherezade/pe-sieve/wiki/4.2.-Change-dump-mode-(dmode))
+   *  [Import table reconstruction (imp)](https://github.com/hasherezade/pe-sieve/wiki/4.3.-Import-table-reconstruction-(imp))
+   *  [Scan non executable memory (data)](https://github.com/hasherezade/pe-sieve/wiki/4.4.-Scan-non-executable-memory-(data))
+5. [API](https://github.com/hasherezade/pe-sieve/wiki/5.-API)
+6. [References](https://github.com/hasherezade/pe-sieve/wiki/References)
