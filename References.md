@@ -11,3 +11,8 @@
 + [HollowsHunter at Softpedia](https://www.softpedia.com/get/Security/Secure-cleaning/Hollows-Hunter.shtml)
 + [HollowsHunter at Major Geeks](https://www.majorgeeks.com/files/details/hollows_hunter.html)
 + [HollowsHunter at Instalki.pl](https://www.instalki.pl/programy/download/Windows/antyspyware/Hollows_Hunter.html)
+
+### Chocolatey
+
++ [PE-sieve at Chocolatey](https://chocolatey.org/packages/pesieve)
++ [HollowsHunter at Chocolatey](https://chocolatey.org/packages/hollowshunter)
