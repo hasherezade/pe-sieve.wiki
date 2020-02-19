@@ -5,6 +5,11 @@
 + [posq-ext-bin](https://github.com/polylogyx/osq-ext-bin) : extension to osquery windows that enhances it with real-time telemetry, log monitoring and other endpoint data collection - _using PE-sieve_
 + [BlueSpawn](https://github.com/ion28/bluespawn) : a tool that helps blue teams monitor Windows systems in real-time against active attackers by detecting anomalous activity - _using PE-sieve_
 
+### Distributions
+
++ [BlackArch](https://blackarch.org/windows.html)
++ [Flare-VM](https://github.com/fireeye/flare-vm)
+
 ### Mirrors
 
 + [PE-sieve at Softpedia](https://www.softpedia.com/get/Security/Security-Related/PE-sieve.shtml)
