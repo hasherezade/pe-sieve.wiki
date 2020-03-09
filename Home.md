@@ -11,6 +11,7 @@ Table of Contents
 3. [Default features](https://github.com/hasherezade/pe-sieve/wiki/3.-Default-features)
    *  [Investigating hooks and patches](https://github.com/hasherezade/pe-sieve/wiki/3.1.-Investigating-hooks-and-patches)
    *  [Payload reconstruction: PE header](https://github.com/hasherezade/pe-sieve/wiki/3.2.-Payload-reconstruction:-PE-header)
+   *  [JSON reports](https://github.com/hasherezade/pe-sieve/wiki/3.3.-JSON-reports)
 4. [Additional features](https://github.com/hasherezade/pe-sieve/wiki/4.-Additional-features-(options))
    *  [Detect shellcodes (`/shellc`)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
    *  [Change dump mode (`/dmode`)](https://github.com/hasherezade/pe-sieve/wiki/4.2.-Change-dump-mode-(dmode))
