@@ -7,3 +7,4 @@ For example:
 ```
 /mignore clr.dll;ntdll.dll
 ```
+![mignore example](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/ignore_module.png)
