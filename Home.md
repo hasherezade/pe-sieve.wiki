@@ -17,6 +17,6 @@ Table of Contents
    *  [Import table reconstruction (`/imp`)](https://github.com/hasherezade/pe-sieve/wiki/4.3.-Import-table-reconstruction-(imp))
    *  [Scan non executable memory (`/data`)](https://github.com/hasherezade/pe-sieve/wiki/4.4.-Scan-non-executable-memory-(data))
    *  [Create a MiniDump of the full process (`/minidmp`)](https://github.com/hasherezade/pe-sieve/wiki/4.5.-Create-a-MiniDump-of-the-full-process-(minidmp))
-   *  [Ignore modules (`/mignore`)](https://github.com/hasherezade/pe-sieve/wiki/4.6-Ignore-modules-(mignore))
+   *  [Ignore modules (`/mignore`)](https://github.com/hasherezade/pe-sieve/wiki/4.6.-Ignore-modules-(mignore))
 5. [API](https://github.com/hasherezade/pe-sieve/wiki/5.-API)
 6. [References](https://github.com/hasherezade/pe-sieve/wiki/References)
