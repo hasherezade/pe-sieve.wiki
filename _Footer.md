@@ -1,1 +1,1 @@
-PE-sieve Wiki, by [hasherezade](https://hasherezade.github.io/)
+[PE-sieve Wiki](https://github.com/hasherezade/pe-sieve/wiki), by [hasherezade](https://hasherezade.github.io/)
