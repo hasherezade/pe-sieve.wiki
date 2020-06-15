@@ -20,5 +20,6 @@ Table of Contents
    *  [Create a MiniDump of the full process (`/minidmp`)](https://github.com/hasherezade/pe-sieve/wiki/4.5.-Create-a-MiniDump-of-the-full-process-(minidmp))
    *  [Ignore modules (`/mignore`)](https://github.com/hasherezade/pe-sieve/wiki/4.6.-Ignore-modules-(mignore))
    *  [Detect IAT Hooks (`/iat`)](https://github.com/hasherezade/pe-sieve/wiki/4.7.-Scan-for-IAT-Hooks-(iat))
+   *  [Create a process reflection before the full scan (`/refl`)](https://github.com/hasherezade/pe-sieve/wiki/4.8.-Create-Process-Reflection-(refl))
 5. [API](https://github.com/hasherezade/pe-sieve/wiki/5.-API)
 6. [References](https://github.com/hasherezade/pe-sieve/wiki/References)
