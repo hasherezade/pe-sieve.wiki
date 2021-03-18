@@ -8,6 +8,7 @@ Table of Contents
 --
 1. [FAQ](https://github.com/hasherezade/pe-sieve/wiki/1.-FAQ)
 2. [How to build](https://github.com/hasherezade/pe-sieve/wiki/2.-How-to-build)
+   *  [How to add PE sieve to your Visual Studio project](https://github.com/hasherezade/pe-sieve/wiki/2.1.-How-to-add-PE-sieve-to-your-Visual-Studio-project)
 3. [Default features](https://github.com/hasherezade/pe-sieve/wiki/3.-Default-features)
    *  [Investigating hooks and patches](https://github.com/hasherezade/pe-sieve/wiki/3.1.-Investigating-hooks-and-patches)
    *  [Payload reconstruction: PE header](https://github.com/hasherezade/pe-sieve/wiki/3.2.-Payload-reconstruction:-PE-header)
