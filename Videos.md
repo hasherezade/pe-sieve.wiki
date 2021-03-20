@@ -6,4 +6,4 @@
 
 + [3 ways to unpack a sample protected with Adderall Protector](https://www.youtube.com/watch?v=tB1imq6ElTI) - by Fumik0_
 
-+ [Unpacking Buran Ransomware: Scylla/ImpRec vs PE-sieve]() - by Malware Research Academy
++ [Unpacking Buran Ransomware: Scylla/ImpRec vs PE-sieve](https://www.youtube.com/watch?v=JOfGmZ-Gu_s) - by Malware Research Academy
