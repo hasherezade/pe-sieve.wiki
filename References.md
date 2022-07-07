@@ -5,6 +5,7 @@
 + [PolyLogyx Windows OSQuery Extension (posq-ext-bin)](https://github.com/polylogyx/osq-ext-bin) : extension to OSQuery Windows that enhances it with real-time telemetry, log monitoring and other endpoint data collection - [_using PE-sieve_](https://github.com/eclecticiq/osq-ext-bin#5-scanning-processes-for-suspicious-memory)
 + [BlueSpawn](https://github.com/ion28/bluespawn) : a tool that helps blue teams monitor Windows systems in real-time against active attackers by detecting anomalous activity _using PE-sieve_
 + [Core Threat scanner](https://corethreat.net/) : [_using PE-sieve_](https://youtu.be/hPuNm6Ee4v4?t=335)
++ [SledgeRE](https://github.com/sledre/sledre) : using PE-sieve/mal_unpack
 
 ### Distributions
 
