@@ -16,6 +16,7 @@ Table of Contents
 4. [Additional features](https://github.com/hasherezade/pe-sieve/wiki/4.-Additional-features-(options))
    *  [Detect shellcodes by patterns (`/shellc`)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
    *  [Detect shellcode by scanning threads' callstack (`/threads`)](https://github.com/hasherezade/pe-sieve/wiki/4.9.-Scan-threads-callstack-(threads))
+   *  [Detect obfuscated encrypted areas (`/obfusc`)](https://github.com/hasherezade/pe-sieve/wiki/4.10.-Detect-obfuscated-encrypted-areas-(obfusc))
    *  [Change dump mode (`/dmode`)](https://github.com/hasherezade/pe-sieve/wiki/4.2.-Change-dump-mode-(dmode))
    *  [Import table reconstruction (`/imp`)](https://github.com/hasherezade/pe-sieve/wiki/4.3.-Import-table-reconstruction-(imp))
    *  [Scan non executable memory (`/data`)](https://github.com/hasherezade/pe-sieve/wiki/4.4.-Scan-non-executable-memory-(data))
