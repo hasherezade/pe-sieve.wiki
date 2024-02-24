@@ -14,7 +14,7 @@ Table of Contents
    *  [Payload reconstruction: PE header](https://github.com/hasherezade/pe-sieve/wiki/3.2.-Payload-reconstruction:-PE-header)
    *  [JSON reports](https://github.com/hasherezade/pe-sieve/wiki/3.3.-JSON-reports)
 4. [Additional features](https://github.com/hasherezade/pe-sieve/wiki/4.-Additional-features-(options))
-   *  [Detect shellcodes by (hardcoded) patterns and statistics (`/shellc`)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
+   *  [Detect shellcodes by (hardcoded) patterns, and statistics (`/shellc`)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
    *  [Detect shellcode by custom patterns (`/pattern`)](https://github.com/hasherezade/pe-sieve/wiki/4.11.-Detect-shellcode-by-custom-patterns-(pattern))
    *  [Detect shellcode by scanning threads' callstack (`/threads`)](https://github.com/hasherezade/pe-sieve/wiki/4.9.-Scan-threads-callstack-(threads))
    *  [Detect obfuscated/encrypted areas (`/obfusc`)](https://github.com/hasherezade/pe-sieve/wiki/4.10.-Detect-obfuscated-areas-(obfusc))
