@@ -25,6 +25,7 @@ Table of Contents
    *  [Ignore modules (`/mignore`)](https://github.com/hasherezade/pe-sieve/wiki/4.6.-Ignore-modules-(mignore))
    *  [Detect IAT Hooks (`/iat`)](https://github.com/hasherezade/pe-sieve/wiki/4.7.-Scan-for-IAT-Hooks-(iat))
    *  [Create a process reflection before the full scan (`/refl`)](https://github.com/hasherezade/pe-sieve/wiki/4.8.-Create-Process-Reflection-(refl))
+   *  [Rebase the dump to the default base (`/rebase`)](https://github.com/hasherezade/pe-sieve/wiki/4.12.-Rebase-dump-to-the-default-base-(rebase))
 5. [API](https://github.com/hasherezade/pe-sieve/wiki/5.-API)
 6. [Docs](https://hasherezade.github.io/pe-sieve/) 📚
 7. [Videos](https://github.com/hasherezade/pe-sieve/wiki/Videos) 🎬 
