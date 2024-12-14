@@ -22,9 +22,9 @@ Table of Contents
    *  [Detect shellcodes by (hardcoded) patterns, and statistics (`/shellc`)](https://github.com/hasherezade/pe-sieve/wiki/4.1.-Detect-shellcodes-(shellc))
    *  [Detect shellcode by custom patterns (`/pattern`)](https://github.com/hasherezade/pe-sieve/wiki/4.11.-Detect-shellcode-by-custom-patterns-(pattern))
    *  [Detect shellcode by scanning threads' callstack (`/threads`)](https://github.com/hasherezade/pe-sieve/wiki/4.9.-Scan-threads-callstack-(threads))
-   *  [Change dump mode (`/dmode`)](https://github.com/hasherezade/pe-sieve/wiki/4.2.-Change-dump-mode-(dmode))
    *  [Import table reconstruction (`/imp`)](https://github.com/hasherezade/pe-sieve/wiki/4.3.-Import-table-reconstruction-(imp))
    *  [Create a MiniDump of the full process (`/minidmp`)](https://github.com/hasherezade/pe-sieve/wiki/4.5.-Create-a-MiniDump-of-the-full-process-(minidmp))
+   *  [Change dump mode (`/dmode`)](https://github.com/hasherezade/pe-sieve/wiki/4.2.-Change-dump-mode-(dmode))
    *  [Rebase the dump to the default base (`/rebase`)](https://github.com/hasherezade/pe-sieve/wiki/4.12.-Rebase-dump-to-the-default-base-(rebase))
 5. [API](https://github.com/hasherezade/pe-sieve/wiki/5.-API)
 6. [Docs](https://hasherezade.github.io/pe-sieve/) 📚
